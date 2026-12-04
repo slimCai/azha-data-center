@@ -1,186 +1,5 @@
 [
   {
-    "date": "2026-06-06",
-    "data": {
-      "Au100g": {
-        "variety": "Au100g",
-        "latestpri": "950.0",
-        "openpri": "968.0",
-        "maxpri": "968.0",
-        "minpri": "950.0",
-        "limit": "-2.35%",
-        "yespri": "972.84",
-        "totalvol": "--",
-        "time": "2026-06-06 12:31:55"
-      },
-      "Au(T+N1)": {
-        "variety": "Au(T+N1)",
-        "latestpri": "1096.7",
-        "openpri": "1096.7",
-        "maxpri": "1096.7",
-        "minpri": "1096.7",
-        "limit": "11.79%",
-        "yespri": "981.00",
-        "totalvol": "2.00",
-        "time": "2026-06-06 12:31:55"
-      },
-      "Au(T+D)": {
-        "variety": "Au(T+D)",
-        "latestpri": "947.77",
-        "openpri": "974.0",
-        "maxpri": "974.6",
-        "minpri": "946.48",
-        "limit": "-2.71%",
-        "yespri": "974.16",
-        "totalvol": "20772.00",
-        "time": "2026-06-06 12:31:55"
-      },
-      "Au99.99": {
-        "variety": "Au99.99",
-        "latestpri": "947.5",
-        "openpri": "975.0",
-        "maxpri": "975.0",
-        "minpri": "940.0",
-        "limit": "-2.76%",
-        "yespri": "974.41",
-        "totalvol": "18014.00",
-        "time": "2026-06-06 12:31:55"
-      },
-      "Au99.95": {
-        "variety": "Au99.95",
-        "latestpri": "--",
-        "openpri": "--",
-        "maxpri": "--",
-        "minpri": "--",
-        "limit": "--",
-        "yespri": "971.66",
-        "totalvol": "--",
-        "time": "2026-06-06 12:31:55"
-      },
-      "Au50g": {
-        "variety": "Au50g",
-        "latestpri": "--",
-        "openpri": "--",
-        "maxpri": "--",
-        "minpri": "--",
-        "limit": "NaN%",
-        "yespri": "--",
-        "totalvol": "--",
-        "time": "2026-06-06 12:31:55"
-      },
-      "Ag99.99": {
-        "variety": "Ag99.99",
-        "latestpri": "--",
-        "openpri": "--",
-        "maxpri": "--",
-        "minpri": "--",
-        "limit": "--",
-        "yespri": "17550.00",
-        "totalvol": "--",
-        "time": "2026-06-06 12:31:55"
-      },
-      "Ag(T+D)": {
-        "variety": "Ag(T+D)",
-        "latestpri": "16420.0",
-        "openpri": "17583.0",
-        "maxpri": "17755.0",
-        "minpri": "16400.0",
-        "limit": "-6.28%",
-        "yespri": "17520.00",
-        "totalvol": "102724.00",
-        "time": "2026-06-06 12:31:55"
-      },
-      "Au(T+N2)": {
-        "variety": "Au(T+N2)",
-        "latestpri": "1050.0",
-        "openpri": "1050.0",
-        "maxpri": "1050.0",
-        "minpri": "1050.0",
-        "limit": "1.94%",
-        "yespri": "1030.00",
-        "totalvol": "2.00",
-        "time": "2026-06-06 12:31:55"
-      },
-      "Pt99.95": {
-        "variety": "Pt99.95",
-        "latestpri": "461.0",
-        "openpri": "468.01",
-        "maxpri": "468.01",
-        "minpri": "461.0",
-        "limit": "-2.46%",
-        "yespri": "472.63",
-        "totalvol": "44.00",
-        "time": "2026-06-06 12:31:55"
-      },
-      "AU995": {
-        "variety": "AU995",
-        "latestpri": "--",
-        "openpri": "--",
-        "maxpri": "--",
-        "minpri": "--",
-        "limit": "--",
-        "yespri": "370.50",
-        "totalvol": "--",
-        "time": "2026-06-06 12:31:55"
-      },
-      "AU99.99": {
-        "variety": "AU99.99",
-        "latestpri": "--",
-        "openpri": "--",
-        "maxpri": "--",
-        "minpri": "--",
-        "limit": "NaN%",
-        "yespri": "--",
-        "totalvol": "--",
-        "time": "2026-06-06 12:31:55"
-      },
-      "MAUTD": {
-        "variety": "MAUTD",
-        "latestpri": "947.9",
-        "openpri": "974.1",
-        "maxpri": "974.78",
-        "minpri": "947.0",
-        "limit": "-2.71%",
-        "yespri": "974.32",
-        "totalvol": "66898.00",
-        "time": "2026-06-06 12:31:55"
-      },
-      "IAU99.99": {
-        "variety": "IAU99.99",
-        "latestpri": "950.0",
-        "openpri": "955.77",
-        "maxpri": "955.77",
-        "minpri": "950.0",
-        "limit": "-2.28%",
-        "yespri": "972.12",
-        "totalvol": "190.00",
-        "time": "2026-06-06 12:31:55"
-      },
-      "IAU100G": {
-        "variety": "IAU100G",
-        "latestpri": "--",
-        "openpri": "--",
-        "maxpri": "--",
-        "minpri": "--",
-        "limit": "--",
-        "yespri": "343.55",
-        "totalvol": "--",
-        "time": "2026-06-06 12:31:55"
-      },
-      "IAU99.5": {
-        "variety": "IAU99.5",
-        "latestpri": "--",
-        "openpri": "--",
-        "maxpri": "--",
-        "minpri": "--",
-        "limit": "--",
-        "yespri": "970.30",
-        "totalvol": "--",
-        "time": "2026-06-06 12:31:55"
-      }
-    }
-  },
-  {
     "date": "2026-06-07",
     "data": {
       "Au100g": {
@@ -32576,6 +32395,187 @@
         "yespri": "773.50",
         "totalvol": "--",
         "time": "2026-12-03 05:46:00"
+      }
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "data": {
+      "Au100g": {
+        "variety": "Au100g",
+        "latestpri": "--",
+        "openpri": "--",
+        "maxpri": "--",
+        "minpri": "--",
+        "limit": "NaN%",
+        "yespri": "787.91",
+        "totalvol": "--",
+        "time": "2026-12-04 09:14:37"
+      },
+      "Au(T+N1)": {
+        "variety": "Au(T+N1)",
+        "latestpri": "--",
+        "openpri": "--",
+        "maxpri": "--",
+        "minpri": "--",
+        "limit": "NaN%",
+        "yespri": "--",
+        "totalvol": "--",
+        "time": "2026-12-04 09:14:37"
+      },
+      "Au(T+D)": {
+        "variety": "Au(T+D)",
+        "latestpri": "801.64",
+        "openpri": "799.35",
+        "maxpri": "809.33",
+        "minpri": "797.95",
+        "limit": "2.09%",
+        "yespri": "785.20",
+        "totalvol": "10808.00",
+        "time": "2026-12-04 09:14:37"
+      },
+      "Au99.99": {
+        "variety": "Au99.99",
+        "latestpri": "802.3",
+        "openpri": "800.0",
+        "maxpri": "809.99",
+        "minpri": "798.0",
+        "limit": "2.07%",
+        "yespri": "786.00",
+        "totalvol": "16912.00",
+        "time": "2026-12-04 09:14:37"
+      },
+      "Au99.95": {
+        "variety": "Au99.95",
+        "latestpri": "--",
+        "openpri": "--",
+        "maxpri": "--",
+        "minpri": "--",
+        "limit": "--",
+        "yespri": "783.75",
+        "totalvol": "--",
+        "time": "2026-12-04 09:14:37"
+      },
+      "Au50g": {
+        "variety": "Au50g",
+        "latestpri": "--",
+        "openpri": "--",
+        "maxpri": "--",
+        "minpri": "--",
+        "limit": "NaN%",
+        "yespri": "--",
+        "totalvol": "--",
+        "time": "2026-12-04 09:14:37"
+      },
+      "Ag99.99": {
+        "variety": "Ag99.99",
+        "latestpri": "--",
+        "openpri": "--",
+        "maxpri": "--",
+        "minpri": "--",
+        "limit": "--",
+        "yespri": "10989.00",
+        "totalvol": "--",
+        "time": "2026-12-04 09:14:37"
+      },
+      "Ag(T+D)": {
+        "variety": "Ag(T+D)",
+        "latestpri": "10898.0",
+        "openpri": "10948.0",
+        "maxpri": "11123.0",
+        "minpri": "10873.0",
+        "limit": "0.41%",
+        "yespri": "10853.00",
+        "totalvol": "58068.00",
+        "time": "2026-12-04 09:14:37"
+      },
+      "Au(T+N2)": {
+        "variety": "Au(T+N2)",
+        "latestpri": "--",
+        "openpri": "--",
+        "maxpri": "--",
+        "minpri": "--",
+        "limit": "--",
+        "yespri": "1050.00",
+        "totalvol": "--",
+        "time": "2026-12-04 09:14:37"
+      },
+      "Pt99.95": {
+        "variety": "Pt99.95",
+        "latestpri": "335.1",
+        "openpri": "335.1",
+        "maxpri": "335.1",
+        "minpri": "335.1",
+        "limit": "-1.30%",
+        "yespri": "339.50",
+        "totalvol": "4.00",
+        "time": "2026-12-04 09:14:37"
+      },
+      "AU995": {
+        "variety": "AU995",
+        "latestpri": "--",
+        "openpri": "--",
+        "maxpri": "--",
+        "minpri": "--",
+        "limit": "--",
+        "yespri": "370.50",
+        "totalvol": "--",
+        "time": "2026-12-04 09:14:37"
+      },
+      "AU99.99": {
+        "variety": "AU99.99",
+        "latestpri": "--",
+        "openpri": "--",
+        "maxpri": "--",
+        "minpri": "--",
+        "limit": "NaN%",
+        "yespri": "--",
+        "totalvol": "--",
+        "time": "2026-12-04 09:14:37"
+      },
+      "MAUTD": {
+        "variety": "MAUTD",
+        "latestpri": "802.0",
+        "openpri": "800.5",
+        "maxpri": "810.0",
+        "minpri": "798.0",
+        "limit": "2.04%",
+        "yespri": "785.98",
+        "totalvol": "11526.00",
+        "time": "2026-12-04 09:14:37"
+      },
+      "IAU99.99": {
+        "variety": "IAU99.99",
+        "latestpri": "803.12",
+        "openpri": "799.72",
+        "maxpri": "804.95",
+        "minpri": "799.72",
+        "limit": "1.87%",
+        "yespri": "788.34",
+        "totalvol": "220.00",
+        "time": "2026-12-04 09:14:37"
+      },
+      "IAU100G": {
+        "variety": "IAU100G",
+        "latestpri": "--",
+        "openpri": "--",
+        "maxpri": "--",
+        "minpri": "--",
+        "limit": "--",
+        "yespri": "343.55",
+        "totalvol": "--",
+        "time": "2026-12-04 09:14:37"
+      },
+      "IAU99.5": {
+        "variety": "IAU99.5",
+        "latestpri": "--",
+        "openpri": "--",
+        "maxpri": "--",
+        "minpri": "--",
+        "limit": "--",
+        "yespri": "786.30",
+        "totalvol": "--",
+        "time": "2026-12-04 09:14:37"
       }
     }
   }
